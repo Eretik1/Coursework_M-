@@ -1,0 +1,107 @@
+# Игнорировать все файлы .docx (документы отчёта)
+*.docx
+
+# ==================== Keil uVision ====================
+# Объектные файлы и листинги
+*.o
+*.obj
+*.lst
+*.crf
+*.d
+*.axf
+*.htm
+*.lnp
+*.sct
+*.dep
+*.map
+*.iex
+*.i
+*.scr
+*.dbg
+
+# Выходные бинарные файлы (прошивки)
+*.bin
+*.hex
+*.elf
+*.mot
+*.s19
+
+# Файлы конфигурации отладки
+*.uvgui*
+*.uvopt
+*.uvoptx
+*.uvproj.*.user
+*.scvd
+*.uvmpw
+*.uvmpw.*
+*.uvguix
+*.dbgconf
+*.jlink
+*.log
+
+# Папки Keil (по умолчанию)
+**/Objects/
+**/Listings/
+**/DebugConfig/
+**/RTE/
+**/Output/
+**/build/
+**/temp/
+
+# Файлы, создаваемые при сборке Keil
+*.crf
+*.d
+*.o
+*.axf
+*.sct
+*.lnp
+*.dep
+*.lst
+*.htm
+*.map
+*.iex
+
+# Другие временные файлы
+*.bak
+*.tmp
+*~
+*.swp
+
+# ==================== Python (GUI) ====================
+# Виртуальное окружение
+venv/
+env/
+ENV/
+.venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.pyc
+
+# Файлы IDE Python
+.idea/
+.vscode/
+*.sublime-*
+
+# Логи и базы данных
+*.log
+*.sqlite
+*.db
+
+
+# ==================== Системные файлы ====================
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ==================== Файлы архивации ====================
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz

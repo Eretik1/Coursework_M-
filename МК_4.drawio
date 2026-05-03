@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="vaD735JpErROHjaYbkVd">
+    <mxGraphModel dx="1239" dy="691" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="480" width="200" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-2" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Проверка наличия данных" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-4" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Перевод целевого МК в режим бутлоадера" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-6" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Синхронизация с системным загрузчиком" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-8" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Массовое стирание флеш-памяти" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-14" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-10" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Постраничная запись прошивки" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Загрузка прошивки" vertex="1">
+          <mxGeometry height="30" width="115" x="362.5" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-15" edge="1" parent="1" source="dy-Pu7xJqIiMq2oy63Ei-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="dy-Pu7xJqIiMq2oy63Ei-13">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Запуск запрограммированного кода" vertex="1">
+          <mxGeometry height="50" width="160" x="340" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="dy-Pu7xJqIiMq2oy63Ei-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#A9C4EB;" value="Выход из режима бутлоадера" vertex="1">
+          <mxGeometry height="40" width="160" x="340" y="460" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

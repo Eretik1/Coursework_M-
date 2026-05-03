@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36" version="29.6.6">
+  <diagram name="Страница-1" id="3Jk9b9u7xRl8OJLBKjTz">
+    <mxGraphModel dx="1472" dy="813" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="" vertex="1">
+          <mxGeometry height="400" width="250" x="230" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelPosition=center;verticalLabelPosition=middle;align=center;verticalAlign=middle;" value="" vertex="1">
+          <mxGeometry height="140" width="160" x="320" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;" value="GUI" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="ПК" vertex="1">
+          <mxGeometry height="30" width="60" x="370" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="USB" vertex="1">
+          <mxGeometry height="30" width="60" x="390" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="МК_1 STM32F103RB" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="265" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-33" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="DzCiAIFlR9wSFs6mxpMo-27" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Интерфей UART2" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="ST_Link" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-22" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-11" style="endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="DzCiAIFlR9wSFs6mxpMo-15" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="370" y="360" as="sourcePoint" />
+            <mxPoint x="370" y="300" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="rx" vertex="1">
+          <mxGeometry height="30" width="60" x="330" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-24" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-15" style="endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="DzCiAIFlR9wSFs6mxpMo-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="430" y="300" as="sourcePoint" />
+            <mxPoint x="430" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="tx" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-27" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Ядро Cortex-M3" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-30" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-27" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DzCiAIFlR9wSFs6mxpMo-11" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-31" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Интерфей UART1" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-32" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-31" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DzCiAIFlR9wSFs6mxpMo-27" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="399.5" y="540" as="sourcePoint" />
+            <mxPoint x="399.5" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-34" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-15" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DzCiAIFlR9wSFs6mxpMo-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="630" y="345" as="sourcePoint" />
+            <mxPoint x="610" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-35" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="170" width="250" x="230" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-37" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="МК_2 STM32F103RB" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Интерфей UART1" vertex="1">
+          <mxGeometry height="60" width="120" x="340" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-40" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-31" style="endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="DzCiAIFlR9wSFs6mxpMo-38" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="540" y="630" as="sourcePoint" />
+            <mxPoint x="540" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-41" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-38" style="endArrow=classic;html=1;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="DzCiAIFlR9wSFs6mxpMo-31" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="620" y="490" as="sourcePoint" />
+            <mxPoint x="620" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="rx" vertex="1">
+          <mxGeometry height="30" width="60" x="330" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-43" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="tx" vertex="1">
+          <mxGeometry height="30" width="60" x="414" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-49" parent="1" style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;textShadow=1;fillColor=#CACACA;movable=1;resizable=1;rotatable=1;deletable=1;editable=1;locked=0;connectable=1;" value="Ядро Cortex-M3" vertex="1">
+          <mxGeometry height="40" width="120" x="340" y="810" as="geometry" />
+        </mxCell>
+        <mxCell id="DzCiAIFlR9wSFs6mxpMo-50" edge="1" parent="1" source="DzCiAIFlR9wSFs6mxpMo-49" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="DzCiAIFlR9wSFs6mxpMo-38" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="660" y="720" as="sourcePoint" />
+            <mxPoint x="660" y="680" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
